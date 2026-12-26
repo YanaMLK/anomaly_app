@@ -1,0 +1,13 @@
+window_size: 24
+batch_size: 32
+epochs: 30
+patience: 15
+learning_rate: 0.001
+weight_decay: 0.0001
+dropout: 0.3
+class_weights: [1.0, 15.0]
+seed_train: 42
+seed_val: 77
+seed_test: 123
+onnx_opset: 17
+onnx_dynamic_batch: true
